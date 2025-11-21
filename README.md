@@ -1,42 +1,16 @@
-# Product Management Web App
+# React + Vite
 
-A simple product management application built with React.\
-It includes product listing, search with debounce, add/edit product
-functionality, pagination, and toggle views (list & card).
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Features
+Currently, two official plugins are available:
 
--   **Product List Display** (List & Card View)
--   **Search with 500ms Debounce**
--   **Add & Edit Product**
--   **Client‑side State Management**
--   **Pagination**
--   **Responsive UI**
--   **Deployed on Vercel**
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Links
+## React Compiler
 
--   **Deployed App:** https://product-management-xi-pied.vercel.app/
--   **GitHub Repo:**
-    https://github.com/PokaManohar/ProductManagement
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Getting Started
+## Expanding the ESLint configuration
 
-### Clone the Repository
-
-``` bash
-git clone https://github.com/PokaManohar/ProductManagement.git
-cd ProductManagement
-```
-
-### Install Dependencies
-
-``` bash
-npm install react react-router-dom lucide-react
-```
-
-### Run the App
-
-``` bash
-npm run dev
-```
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
